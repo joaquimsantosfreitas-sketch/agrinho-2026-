@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portal Interativo Agrinho 2026</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#2e7d32,#4caf50);
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:60px 20px;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+header p{
+    margin-top:10px;
+    font-size:1.2rem;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    color:#333;
+    border-radius:15px;
+    padding:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h2{
+    color:#2e7d32;
+    margin-bottom:10px;
+}
+
+.quiz{
+    margin-top:50px;
+    background:white;
+    color:#333;
+    padding:30px;
+    border-radius:15px;
+}
+
+.quiz h2{
+    color:#2e7d32;
+}
+
+button{
+    margin-top:15px;
+    padding:12px 20px;
+    border:none;
+    border-radius:10px;
+    background:#2e7d32;
+    color:white;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1b5e20;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌱 Portal Interativo Agrinho 2026</h1>
+    <p>Complemento do Projeto Principal</p>
+</header>
+
+<div class="container">
+
+    <div class="cards">
+
+        <div class="card">
+            <h2>🌾 Campo</h2>
+            <p>
+                O campo produz alimentos, matérias-primas e contribui para o desenvolvimento econômico.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>🏙 Cidade</h2>
+            <p>
+                A cidade transforma, distribui e consome produtos vindos do meio rural.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>🌎 Sustentabilidade</h2>
+            <p>
+                Produzir preservando os recursos naturais garante qualidade de vida para todos.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>💡 Tecnologia</h2>
+            <p>
+                A inovação aproxima campo e cidade através de máquinas, internet e inteligência de dados.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="quiz">
+
+        <h2>🎯 Quiz Agrinho</h2>
+
+        <p>
+            Qual é o principal objetivo da conexão entre campo e cidade?
+        </p>
+
+        <button onclick="resposta()">
+            Ver Resposta
+        </button>
+
+        <p id="resultado"></p>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>Projeto Complementar • Agrinho 2026</p>
+</footer>
+
+<script>
+function resposta(){
+    document.getElementById("resultado").innerHTML =
+    "✅ Garantir a produção, distribuição e consumo sustentável de recursos e alimentos.";
+}
+</script>
+
+</body>
+</html>
